@@ -26,7 +26,7 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.23.2) | `v0.23.2` | *1 day ago* |
+| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.23.3) | `v0.23.3` | *today* |
 | [cinc-project/cinc-cli](https://github.com/cinc-project/cinc-cli/releases/tag/v0.30.0) | `v0.30.0` | *2 days ago* |
 | [sous-chefs/.github](https://github.com/sous-chefs/.github/releases/tag/9.0.2) | `9.0.2` | *2 days ago* |
 | [sous-chefs/djbdns](https://github.com/sous-chefs/djbdns/releases/tag/v6.0.0) | `v6.0.0` | *3 days ago* |
