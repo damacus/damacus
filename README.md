@@ -14,11 +14,11 @@
 
 | Repository | Description |
 |:-----------|:------------|
+| [**damacus/cinc-boxes**](https://github.com/damacus/cinc-boxes) | An independent open-source registry for Vagrant boxes. |
 | [**damacus/release-mirror**](https://github.com/damacus/release-mirror) | A simple JSON endpoint for publishing internal Docker container versions and pointers so that Renovate can update private registries |
 | [**damacus/k8s-reflecto-rs**](https://github.com/damacus/k8s-reflecto-rs) | *—* |
 | [**damacus/loom-ui**](https://github.com/damacus/loom-ui) | Reusable Leptos UI components built on Leptix primitives |
 | [**damacus/k8s-sideca-rs**](https://github.com/damacus/k8s-sideca-rs) | *—* |
-| [**damacus/growhat-rs**](https://github.com/damacus/growhat-rs) | Rust port of the Grow hat by Pimoroni |
 
 ---
 
