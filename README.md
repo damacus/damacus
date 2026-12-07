@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
+| [sous-chefs/foreman](https://github.com/sous-chefs/foreman/releases/tag/v2.0.1) | `v2.0.1` | *today* |
+| [sous-chefs/.github](https://github.com/sous-chefs/.github/releases/tag/v9.0.3) | `v9.0.3` | *today* |
+| [sous-chefs/aws](https://github.com/sous-chefs/aws/releases/tag/v10.3.0) | `v10.3.0` | *today* |
 | [damacus/med-tracker](https://github.com/damacus/med-tracker/releases/tag/v0.6.14) | `v0.6.14` | *3 days ago* |
-| [sous-chefs/aws](https://github.com/sous-chefs/aws/releases/tag/v10.2.0) | `v10.2.0` | *4 days ago* |
 | [test-kitchen/test-kitchen](https://github.com/test-kitchen/test-kitchen/releases/tag/v4.3.0) | `v4.3.0` | *4 days ago* |
-| [damacus/k8s-reflecto-rs](https://github.com/damacus/k8s-reflecto-rs/releases/tag/v0.1.6) | `v0.1.6` | *5 days ago* |
-| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.23.3) | `v0.23.3` | *1 week ago* |
 
 ---
 
