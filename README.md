@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
+| [damacus/gitlab-runner-tui](https://github.com/damacus/gitlab-runner-tui/releases/tag/dev-glab-oauth-2) | `dev-glab-oauth-2` | *today* |
 | [damacus/freeagent-cli](https://github.com/damacus/freeagent-cli/releases/tag/v0.7.0) | `v0.7.0` | *1 day ago* |
 | [sous-chefs/aws](https://github.com/sous-chefs/aws/releases/tag/v10.4.0) | `v10.4.0` | *1 day ago* |
 | [damacus/robovac](https://github.com/damacus/robovac/releases/tag/v2.6.1) | `v2.6.1` | *1 day ago* |
 | [sous-chefs/foreman](https://github.com/sous-chefs/foreman/releases/tag/v2.0.1) | `v2.0.1` | *1 day ago* |
-| [sous-chefs/.github](https://github.com/sous-chefs/.github/releases/tag/v9.0.3) | `v9.0.3` | *1 day ago* |
 
 ---
 
