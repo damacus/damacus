@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
+| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.24.0) | `v0.24.0` | *today* |
 | [damacus/gitlab-runner-tui](https://github.com/damacus/gitlab-runner-tui/releases/tag/dev-glab-oauth-2) | `dev-glab-oauth-2` | *1 day ago* |
 | [damacus/freeagent-cli](https://github.com/damacus/freeagent-cli/releases/tag/v0.7.0) | `v0.7.0` | *2 days ago* |
 | [sous-chefs/aws](https://github.com/sous-chefs/aws/releases/tag/v10.4.0) | `v10.4.0` | *2 days ago* |
 | [damacus/robovac](https://github.com/damacus/robovac/releases/tag/v2.6.1) | `v2.6.1` | *2 days ago* |
-| [sous-chefs/foreman](https://github.com/sous-chefs/foreman/releases/tag/v2.0.1) | `v2.0.1` | *2 days ago* |
 
 ---
 
