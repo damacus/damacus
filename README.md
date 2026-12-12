@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [test-kitchen/kitchen-dokken](https://github.com/test-kitchen/kitchen-dokken/releases/tag/v2.25.1) | `v2.25.1` | *1 day ago* |
-| [sous-chefs/haproxy](https://github.com/sous-chefs/haproxy/releases/tag/v14.0.0) | `v14.0.0` | *1 day ago* |
-| [damacus/cinc-boxes](https://github.com/damacus/cinc-boxes/releases/tag/v0.1.0) | `v0.1.0` | *1 day ago* |
-| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.24.0) | `v0.24.0` | *2 days ago* |
-| [damacus/gitlab-runner-tui](https://github.com/damacus/gitlab-runner-tui/releases/tag/dev-glab-oauth-2) | `dev-glab-oauth-2` | *3 days ago* |
+| [damacus/k8s-reflecto-rs](https://github.com/damacus/k8s-reflecto-rs/releases/tag/v0.1.7) | `v0.1.7` | *today* |
+| [test-kitchen/kitchen-dokken](https://github.com/test-kitchen/kitchen-dokken/releases/tag/v2.25.1) | `v2.25.1` | *2 days ago* |
+| [sous-chefs/haproxy](https://github.com/sous-chefs/haproxy/releases/tag/v14.0.0) | `v14.0.0` | *2 days ago* |
+| [damacus/cinc-boxes](https://github.com/damacus/cinc-boxes/releases/tag/v0.1.0) | `v0.1.0` | *2 days ago* |
+| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.24.0) | `v0.24.0` | *3 days ago* |
 
 ---
 
@@ -38,7 +38,7 @@
 
 | Repository | Description | Starred |
 |:-----------|:------------|--------:|
-| [**noderings/kitchen-noderings**](https://github.com/noderings/kitchen-noderings) | Test Kitchen driver for NodeRings: run your cookbook and infrastructure tests on NodeRings virtual machines. | *1 day ago* |
+| [**noderings/kitchen-noderings**](https://github.com/noderings/kitchen-noderings) | Test Kitchen driver for NodeRings: run your cookbook and infrastructure tests on NodeRings virtual machines. | *2 days ago* |
 | [**perfectra1n/fjo**](https://github.com/perfectra1n/fjo) | A CLI for interacting with Forgejo that feels like `gh`, and implements all endpoints. | *2 months ago* |
 | [**eleboucher/memini**](https://github.com/eleboucher/memini) | Give any MCP-capable agent persistent memory: remember/recall over a tiered store with hybrid vector &#43; keyword retrieval. Single Go binary, SQLite or Postgres, embedded admin UI. | *3 months ago* |
 | [**MadBomber/asgard**](https://github.com/MadBomber/asgard) | A Ruby-based task runner for any project, any language.  Its built on the might Thor ruby library. Projects define tasks in a .loki file.  Task dependency is tracked and tasks can run concurrently. | *3 months ago* |
