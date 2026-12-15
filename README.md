@@ -14,11 +14,11 @@
 
 | Repository | Description |
 |:-----------|:------------|
+| [**damacus/swamp**](https://github.com/damacus/swamp) | *—* |
+| [**damacus/swam**](https://github.com/damacus/swam) | *—* |
 | [**damacus/tasks-expressive**](https://github.com/damacus/tasks-expressive) | *—* |
 | [**damacus/cinc-boxes**](https://github.com/damacus/cinc-boxes) | An independent open-source registry for Vagrant boxes. |
 | [**damacus/release-mirror**](https://github.com/damacus/release-mirror) | A simple JSON endpoint for publishing internal Docker container versions and pointers so that Renovate can update private registries |
-| [**damacus/k8s-reflecto-rs**](https://github.com/damacus/k8s-reflecto-rs) | *—* |
-| [**damacus/loom-ui**](https://github.com/damacus/loom-ui) | Reusable Leptos UI components built on Leptix primitives |
 
 ---
 
@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [damacus/med-tracker](https://github.com/damacus/med-tracker/releases/tag/v0.6.15) | `v0.6.15` | *1 day ago* |
-| [damacus/k8s-reflecto-rs](https://github.com/damacus/k8s-reflecto-rs/releases/tag/v0.1.7) | `v0.1.7` | *2 days ago* |
-| [test-kitchen/kitchen-dokken](https://github.com/test-kitchen/kitchen-dokken/releases/tag/v2.25.1) | `v2.25.1` | *4 days ago* |
-| [sous-chefs/haproxy](https://github.com/sous-chefs/haproxy/releases/tag/v14.0.0) | `v14.0.0` | *4 days ago* |
-| [damacus/cinc-boxes](https://github.com/damacus/cinc-boxes/releases/tag/v0.1.0) | `v0.1.0` | *4 days ago* |
+| [damacus/med-tracker](https://github.com/damacus/med-tracker/releases/tag/v0.6.15) | `v0.6.15` | *2 days ago* |
+| [damacus/k8s-reflecto-rs](https://github.com/damacus/k8s-reflecto-rs/releases/tag/v0.1.7) | `v0.1.7` | *3 days ago* |
+| [test-kitchen/kitchen-dokken](https://github.com/test-kitchen/kitchen-dokken/releases/tag/v2.25.1) | `v2.25.1` | *5 days ago* |
+| [sous-chefs/haproxy](https://github.com/sous-chefs/haproxy/releases/tag/v14.0.0) | `v14.0.0` | *5 days ago* |
+| [damacus/cinc-boxes](https://github.com/damacus/cinc-boxes/releases/tag/v0.1.0) | `v0.1.0` | *5 days ago* |
 
 ---
 
@@ -38,7 +38,7 @@
 
 | Repository | Description | Starred |
 |:-----------|:------------|--------:|
-| [**noderings/kitchen-noderings**](https://github.com/noderings/kitchen-noderings) | Test Kitchen driver for NodeRings: run your cookbook and infrastructure tests on NodeRings virtual machines | *4 days ago* |
+| [**noderings/kitchen-noderings**](https://github.com/noderings/kitchen-noderings) | Test Kitchen driver for NodeRings: run your cookbook and infrastructure tests on NodeRings virtual machines | *5 days ago* |
 | [**perfectra1n/fjo**](https://github.com/perfectra1n/fjo) | A CLI for interacting with Forgejo that feels like `gh`, and implements all endpoints. | *2 months ago* |
 | [**eleboucher/memini**](https://github.com/eleboucher/memini) | Give any MCP-capable agent persistent memory: remember/recall over a tiered store with hybrid vector &#43; keyword retrieval. Single Go binary, SQLite or Postgres, embedded admin UI. | *3 months ago* |
 | [**MadBomber/asgard**](https://github.com/MadBomber/asgard) | A Ruby-based task runner for any project, any language.  Its built on the might Thor ruby library. Projects define tasks in a .loki file.  Task dependency is tracked and tasks can run concurrently. | *3 months ago* |
