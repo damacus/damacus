@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.24.1) | `v0.24.1` | *today* |
-| [damacus/med-tracker](https://github.com/damacus/med-tracker/releases/tag/v0.6.17) | `v0.6.17` | *1 day ago* |
-| [damacus/k8s-reflecto-rs](https://github.com/damacus/k8s-reflecto-rs/releases/tag/v0.1.7) | `v0.1.7` | *5 days ago* |
+| [cinc-project/cinc-cli](https://github.com/cinc-project/cinc-cli/releases/tag/v0.31.0) | `v0.31.0` | *today* |
+| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.24.1) | `v0.24.1` | *1 day ago* |
+| [damacus/med-tracker](https://github.com/damacus/med-tracker/releases/tag/v0.6.17) | `v0.6.17` | *2 days ago* |
+| [damacus/k8s-reflecto-rs](https://github.com/damacus/k8s-reflecto-rs/releases/tag/v0.1.7) | `v0.1.7` | *6 days ago* |
 | [test-kitchen/kitchen-dokken](https://github.com/test-kitchen/kitchen-dokken/releases/tag/v2.25.1) | `v2.25.1` | *1 week ago* |
-| [sous-chefs/haproxy](https://github.com/sous-chefs/haproxy/releases/tag/v14.0.0) | `v14.0.0` | *1 week ago* |
 
 ---
 
