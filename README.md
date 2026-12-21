@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [sous-chefs/selinux](https://github.com/sous-chefs/selinux/releases/tag/v7.0.1) | `v7.0.1` | *today* |
-| [sous-chefs/lvm](https://github.com/sous-chefs/lvm/releases/tag/v7.0.1) | `v7.0.1` | *today* |
-| [sous-chefs/mariadb](https://github.com/sous-chefs/mariadb/releases/tag/v6.2.5) | `v6.2.5` | *today* |
-| [sous-chefs/vagrant](https://github.com/sous-chefs/vagrant/releases/tag/v5.0.2) | `v5.0.2` | *today* |
-| [sous-chefs/homebrew](https://github.com/sous-chefs/homebrew/releases/tag/v7.0.1) | `v7.0.1` | *today* |
+| [sous-chefs/visualstudio](https://github.com/sous-chefs/visualstudio/releases/tag/v3.1.1) | `v3.1.1` | *today* |
+| [sous-chefs/postfix](https://github.com/sous-chefs/postfix/releases/tag/v7.0.4) | `v7.0.4` | *today* |
+| [sous-chefs/mariadb](https://github.com/sous-chefs/mariadb/releases/tag/v6.2.6) | `v6.2.6` | *today* |
+| [sous-chefs/rundeck](https://github.com/sous-chefs/rundeck/releases/tag/v8.2.1) | `v8.2.1` | *today* |
+| [sous-chefs/sql_server](https://github.com/sous-chefs/sql_server/releases/tag/v8.0.8) | `v8.0.8` | *today* |
 
 ---
 
