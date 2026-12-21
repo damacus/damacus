@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [damacus/med-tracker](https://github.com/damacus/med-tracker/releases/tag/v0.6.18) | `v0.6.18` | *1 day ago* |
-| [cinc-project/cinc-cli](https://github.com/cinc-project/cinc-cli/releases/tag/v0.31.0) | `v0.31.0` | *3 days ago* |
-| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.24.1) | `v0.24.1` | *4 days ago* |
-| [damacus/k8s-reflecto-rs](https://github.com/damacus/k8s-reflecto-rs/releases/tag/v0.1.7) | `v0.1.7` | *1 week ago* |
-| [test-kitchen/kitchen-dokken](https://github.com/test-kitchen/kitchen-dokken/releases/tag/v2.25.1) | `v2.25.1` | *1 week ago* |
+| [sous-chefs/selinux](https://github.com/sous-chefs/selinux/releases/tag/v7.0.1) | `v7.0.1` | *today* |
+| [sous-chefs/lvm](https://github.com/sous-chefs/lvm/releases/tag/v7.0.1) | `v7.0.1` | *today* |
+| [sous-chefs/mariadb](https://github.com/sous-chefs/mariadb/releases/tag/v6.2.5) | `v6.2.5` | *today* |
+| [sous-chefs/vagrant](https://github.com/sous-chefs/vagrant/releases/tag/v5.0.2) | `v5.0.2` | *today* |
+| [sous-chefs/homebrew](https://github.com/sous-chefs/homebrew/releases/tag/v7.0.1) | `v7.0.1` | *today* |
 
 ---
 
