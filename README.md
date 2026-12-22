@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [damacus/med-tracker](https://github.com/damacus/med-tracker/releases/tag/v0.6.19) | `v0.6.19` | *today* |
-| [sous-chefs/visualstudio](https://github.com/sous-chefs/visualstudio/releases/tag/v3.1.1) | `v3.1.1` | *1 day ago* |
-| [sous-chefs/postfix](https://github.com/sous-chefs/postfix/releases/tag/v7.0.4) | `v7.0.4` | *1 day ago* |
-| [sous-chefs/mariadb](https://github.com/sous-chefs/mariadb/releases/tag/v6.2.6) | `v6.2.6` | *1 day ago* |
-| [sous-chefs/rundeck](https://github.com/sous-chefs/rundeck/releases/tag/v8.2.1) | `v8.2.1` | *1 day ago* |
+| [sous-chefs/postgresql](https://github.com/sous-chefs/postgresql/releases/tag/v13.1.0) | `v13.1.0` | *today* |
+| [sous-chefs/chrony](https://github.com/sous-chefs/chrony/releases/tag/v2.1.0) | `v2.1.0` | *today* |
+| [sous-chefs/perl](https://github.com/sous-chefs/perl/releases/tag/v9.0.2) | `v9.0.2` | *today* |
+| [sous-chefs/github](https://github.com/sous-chefs/github/releases/tag/v1.2.0) | `v1.2.0` | *today* |
+| [sous-chefs/jenkins](https://github.com/sous-chefs/jenkins/releases/tag/v11.0.2) | `v11.0.2` | *today* |
 
 ---
 
