@@ -14,11 +14,11 @@
 
 | Repository | Description |
 |:-----------|:------------|
+| [**damacus/puepue**](https://github.com/damacus/puepue) | Local background jobs and agent-aware queues for Swamp |
 | [**damacus/swamp**](https://github.com/damacus/swamp) | *—* |
 | [**damacus/swam**](https://github.com/damacus/swam) | *—* |
 | [**damacus/tasks-expressive**](https://github.com/damacus/tasks-expressive) | *—* |
 | [**damacus/cinc-boxes**](https://github.com/damacus/cinc-boxes) | An independent open-source registry for Vagrant boxes. |
-| [**damacus/release-mirror**](https://github.com/damacus/release-mirror) | A simple JSON endpoint for publishing internal Docker container versions and pointers so that Renovate can update private registries |
 
 ---
 
@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [sous-chefs/visualstudio](https://github.com/sous-chefs/visualstudio/releases/tag/v3.1.1) | `v3.1.1` | *today* |
-| [sous-chefs/postfix](https://github.com/sous-chefs/postfix/releases/tag/v7.0.4) | `v7.0.4` | *today* |
-| [sous-chefs/mariadb](https://github.com/sous-chefs/mariadb/releases/tag/v6.2.6) | `v6.2.6` | *today* |
-| [sous-chefs/rundeck](https://github.com/sous-chefs/rundeck/releases/tag/v8.2.1) | `v8.2.1` | *today* |
-| [sous-chefs/sql_server](https://github.com/sous-chefs/sql_server/releases/tag/v8.0.8) | `v8.0.8` | *today* |
+| [damacus/med-tracker](https://github.com/damacus/med-tracker/releases/tag/v0.6.19) | `v0.6.19` | *today* |
+| [sous-chefs/visualstudio](https://github.com/sous-chefs/visualstudio/releases/tag/v3.1.1) | `v3.1.1` | *1 day ago* |
+| [sous-chefs/postfix](https://github.com/sous-chefs/postfix/releases/tag/v7.0.4) | `v7.0.4` | *1 day ago* |
+| [sous-chefs/mariadb](https://github.com/sous-chefs/mariadb/releases/tag/v6.2.6) | `v6.2.6` | *1 day ago* |
+| [sous-chefs/rundeck](https://github.com/sous-chefs/rundeck/releases/tag/v8.2.1) | `v8.2.1` | *1 day ago* |
 
 ---
 
