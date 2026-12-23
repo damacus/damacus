@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [sous-chefs/grafana](https://github.com/sous-chefs/grafana/releases/tag/v11.1.0) | `v11.1.0` | *today* |
-| [sous-chefs/pyenv](https://github.com/sous-chefs/pyenv/releases/tag/v5.1.0) | `v5.1.0` | *today* |
-| [sous-chefs/mariadb](https://github.com/sous-chefs/mariadb/releases/tag/v6.3.0) | `v6.3.0` | *today* |
-| [sous-chefs/docker](https://github.com/sous-chefs/docker/releases/tag/v12.2.0) | `v12.2.0` | *today* |
-| [sous-chefs/ark](https://github.com/sous-chefs/ark/releases/tag/v7.1.0) | `v7.1.0` | *today* |
+| [sous-chefs/zabbix-agent](https://github.com/sous-chefs/zabbix-agent/releases/tag/v1.1.0) | `v1.1.0` | *today* |
+| [sous-chefs/consul](https://github.com/sous-chefs/consul/releases/tag/v6.1.0) | `v6.1.0` | *today* |
+| [sous-chefs/ntp](https://github.com/sous-chefs/ntp/releases/tag/v7.1.0) | `v7.1.0` | *today* |
+| [sous-chefs/tomcat](https://github.com/sous-chefs/tomcat/releases/tag/v6.1.0) | `v6.1.0` | *today* |
+| [sous-chefs/kafka](https://github.com/sous-chefs/kafka/releases/tag/v4.1.0) | `v4.1.0` | *today* |
 
 ---
 
