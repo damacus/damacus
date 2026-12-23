@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [damacus/paperless-cli](https://github.com/damacus/paperless-cli/releases/tag/v2.1.7) | `v2.1.7` | *today* |
-| [sous-chefs/.github](https://github.com/sous-chefs/.github/releases/tag/v9.0.4) | `v9.0.4` | *today* |
-| [sous-chefs/postgresql](https://github.com/sous-chefs/postgresql/releases/tag/v13.1.0) | `v13.1.0` | *today* |
-| [sous-chefs/chrony](https://github.com/sous-chefs/chrony/releases/tag/v2.1.0) | `v2.1.0` | *today* |
-| [sous-chefs/perl](https://github.com/sous-chefs/perl/releases/tag/v9.0.2) | `v9.0.2` | *today* |
+| [damacus/paperless-cli](https://github.com/damacus/paperless-cli/releases/tag/v2.1.7) | `v2.1.7` | *1 day ago* |
+| [sous-chefs/.github](https://github.com/sous-chefs/.github/releases/tag/v9.0.4) | `v9.0.4` | *1 day ago* |
+| [sous-chefs/postgresql](https://github.com/sous-chefs/postgresql/releases/tag/v13.1.0) | `v13.1.0` | *1 day ago* |
+| [sous-chefs/chrony](https://github.com/sous-chefs/chrony/releases/tag/v2.1.0) | `v2.1.0` | *1 day ago* |
+| [sous-chefs/perl](https://github.com/sous-chefs/perl/releases/tag/v9.0.2) | `v9.0.2` | *1 day ago* |
 
 ---
 
