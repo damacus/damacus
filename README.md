@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [damacus/paperless-cli](https://github.com/damacus/paperless-cli/releases/tag/v2.1.7) | `v2.1.7` | *1 day ago* |
-| [sous-chefs/.github](https://github.com/sous-chefs/.github/releases/tag/v9.0.4) | `v9.0.4` | *1 day ago* |
-| [sous-chefs/postgresql](https://github.com/sous-chefs/postgresql/releases/tag/v13.1.0) | `v13.1.0` | *1 day ago* |
-| [sous-chefs/chrony](https://github.com/sous-chefs/chrony/releases/tag/v2.1.0) | `v2.1.0` | *1 day ago* |
-| [sous-chefs/perl](https://github.com/sous-chefs/perl/releases/tag/v9.0.2) | `v9.0.2` | *1 day ago* |
+| [sous-chefs/grafana](https://github.com/sous-chefs/grafana/releases/tag/v11.1.0) | `v11.1.0` | *today* |
+| [sous-chefs/pyenv](https://github.com/sous-chefs/pyenv/releases/tag/v5.1.0) | `v5.1.0` | *today* |
+| [sous-chefs/mariadb](https://github.com/sous-chefs/mariadb/releases/tag/v6.3.0) | `v6.3.0` | *today* |
+| [sous-chefs/docker](https://github.com/sous-chefs/docker/releases/tag/v12.2.0) | `v12.2.0` | *today* |
+| [sous-chefs/ark](https://github.com/sous-chefs/ark/releases/tag/v7.1.0) | `v7.1.0` | *today* |
 
 ---
 
