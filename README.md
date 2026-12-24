@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
+| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.26.1) | `v0.26.1` | *today* |
+| [cinc-project/cinc-cli](https://github.com/cinc-project/cinc-cli/releases/tag/v0.32.1) | `v0.32.1` | *today* |
+| [damacus/puepue](https://github.com/damacus/puepue/releases/tag/v0.1.0) | `v0.1.0` | *today* |
 | [sous-chefs/lvm](https://github.com/sous-chefs/lvm/releases/tag/v7.0.2) | `v7.0.2` | *today* |
 | [sous-chefs/filesystem](https://github.com/sous-chefs/filesystem/releases/tag/v6.1.0) | `v6.1.0` | *today* |
-| [sous-chefs/nrpe](https://github.com/sous-chefs/nrpe/releases/tag/v5.1.0) | `v5.1.0` | *today* |
-| [sous-chefs/chef-splunk](https://github.com/sous-chefs/chef-splunk/releases/tag/v10.0.1) | `v10.0.1` | *today* |
-| [sous-chefs/ruby_rbenv](https://github.com/sous-chefs/ruby_rbenv/releases/tag/v6.1.0) | `v6.1.0` | *today* |
 
 ---
 
