@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [sous-chefs/bind](https://github.com/sous-chefs/bind/releases/tag/bind-v4.1.0) | `bind-v4.1.0` | *1 day ago* |
-| [sous-chefs/jenkins](https://github.com/sous-chefs/jenkins/releases/tag/v11.1.0) | `v11.1.0` | *1 day ago* |
-| [sous-chefs/dhcp](https://github.com/sous-chefs/dhcp/releases/tag/v9.1.0) | `v9.1.0` | *1 day ago* |
-| [sous-chefs/java](https://github.com/sous-chefs/java/releases/tag/v15.1.0) | `v15.1.0` | *1 day ago* |
-| [sous-chefs/zabbix-agent](https://github.com/sous-chefs/zabbix-agent/releases/tag/v1.1.0) | `v1.1.0` | *1 day ago* |
+| [sous-chefs/lvm](https://github.com/sous-chefs/lvm/releases/tag/v7.0.2) | `v7.0.2` | *today* |
+| [sous-chefs/filesystem](https://github.com/sous-chefs/filesystem/releases/tag/v6.1.0) | `v6.1.0` | *today* |
+| [sous-chefs/nrpe](https://github.com/sous-chefs/nrpe/releases/tag/v5.1.0) | `v5.1.0` | *today* |
+| [sous-chefs/chef-splunk](https://github.com/sous-chefs/chef-splunk/releases/tag/v10.0.1) | `v10.0.1` | *today* |
+| [sous-chefs/ruby_rbenv](https://github.com/sous-chefs/ruby_rbenv/releases/tag/v6.1.0) | `v6.1.0` | *today* |
 
 ---
 
