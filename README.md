@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [sous-chefs/zabbix-agent](https://github.com/sous-chefs/zabbix-agent/releases/tag/v1.1.0) | `v1.1.0` | *today* |
-| [sous-chefs/consul](https://github.com/sous-chefs/consul/releases/tag/v6.1.0) | `v6.1.0` | *today* |
-| [sous-chefs/ntp](https://github.com/sous-chefs/ntp/releases/tag/v7.1.0) | `v7.1.0` | *today* |
-| [sous-chefs/tomcat](https://github.com/sous-chefs/tomcat/releases/tag/v6.1.0) | `v6.1.0` | *today* |
-| [sous-chefs/kafka](https://github.com/sous-chefs/kafka/releases/tag/v4.1.0) | `v4.1.0` | *today* |
+| [sous-chefs/bind](https://github.com/sous-chefs/bind/releases/tag/bind-v4.1.0) | `bind-v4.1.0` | *1 day ago* |
+| [sous-chefs/jenkins](https://github.com/sous-chefs/jenkins/releases/tag/v11.1.0) | `v11.1.0` | *1 day ago* |
+| [sous-chefs/dhcp](https://github.com/sous-chefs/dhcp/releases/tag/v9.1.0) | `v9.1.0` | *1 day ago* |
+| [sous-chefs/java](https://github.com/sous-chefs/java/releases/tag/v15.1.0) | `v15.1.0` | *1 day ago* |
+| [sous-chefs/zabbix-agent](https://github.com/sous-chefs/zabbix-agent/releases/tag/v1.1.0) | `v1.1.0` | *1 day ago* |
 
 ---
 
@@ -38,7 +38,7 @@
 
 | Repository | Description | Starred |
 |:-----------|:------------|--------:|
-| [**noderings/kitchen-noderings**](https://github.com/noderings/kitchen-noderings) | Test Kitchen driver for NodeRings: run your cookbook and infrastructure tests on NodeRings virtual machines | *1 week ago* |
+| [**noderings/kitchen-noderings**](https://github.com/noderings/kitchen-noderings) | Test Kitchen driver for NodeRings: run your cookbook and infrastructure tests on NodeRings virtual machines | *2 weeks ago* |
 | [**perfectra1n/fjo**](https://github.com/perfectra1n/fjo) | A CLI for interacting with Forgejo that feels like `gh`, and implements all endpoints. | *2 months ago* |
 | [**eleboucher/memini**](https://github.com/eleboucher/memini) | Give any MCP-capable agent persistent memory: remember/recall over a tiered store with hybrid vector &#43; keyword retrieval. Single Go binary, SQLite or Postgres, embedded admin UI. | *3 months ago* |
 | [**MadBomber/asgard**](https://github.com/MadBomber/asgard) | A Ruby-based task runner for any project, any language.  Its built on the might Thor ruby library. Projects define tasks in a .loki file.  Task dependency is tracked and tasks can run concurrently. | *3 months ago* |
