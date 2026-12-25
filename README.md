@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [cinc-project/cinc-cli](https://github.com/cinc-project/cinc-cli/releases/tag/v0.33.0) | `v0.33.0` | *today* |
-| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.28.0) | `v0.28.0` | *today* |
-| [damacus/puepue](https://github.com/damacus/puepue/releases/tag/v0.1.0) | `v0.1.0` | *1 day ago* |
-| [sous-chefs/lvm](https://github.com/sous-chefs/lvm/releases/tag/v7.0.2) | `v7.0.2` | *1 day ago* |
-| [sous-chefs/filesystem](https://github.com/sous-chefs/filesystem/releases/tag/v6.1.0) | `v6.1.0` | *1 day ago* |
+| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.29.0) | `v0.29.0` | *today* |
+| [cinc-project/cinc-cli](https://github.com/cinc-project/cinc-cli/releases/tag/v0.34.1) | `v0.34.1` | *today* |
+| [sous-chefs/network_interfaces](https://github.com/sous-chefs/network_interfaces/releases/tag/v3.0.1) | `v3.0.1` | *today* |
+| [sous-chefs/nexus](https://github.com/sous-chefs/nexus/releases/tag/v5.0.2) | `v5.0.2` | *today* |
+| [sous-chefs/sc-mongodb](https://github.com/sous-chefs/sc-mongodb/releases/tag/v7.0.0) | `v7.0.0` | *today* |
 
 ---
 
