@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.26.1) | `v0.26.1` | *today* |
-| [cinc-project/cinc-cli](https://github.com/cinc-project/cinc-cli/releases/tag/v0.32.1) | `v0.32.1` | *today* |
-| [damacus/puepue](https://github.com/damacus/puepue/releases/tag/v0.1.0) | `v0.1.0` | *today* |
-| [sous-chefs/lvm](https://github.com/sous-chefs/lvm/releases/tag/v7.0.2) | `v7.0.2` | *today* |
-| [sous-chefs/filesystem](https://github.com/sous-chefs/filesystem/releases/tag/v6.1.0) | `v6.1.0` | *today* |
+| [cinc-project/cinc-cli](https://github.com/cinc-project/cinc-cli/releases/tag/v0.33.0) | `v0.33.0` | *today* |
+| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.28.0) | `v0.28.0` | *today* |
+| [damacus/puepue](https://github.com/damacus/puepue/releases/tag/v0.1.0) | `v0.1.0` | *1 day ago* |
+| [sous-chefs/lvm](https://github.com/sous-chefs/lvm/releases/tag/v7.0.2) | `v7.0.2` | *1 day ago* |
+| [sous-chefs/filesystem](https://github.com/sous-chefs/filesystem/releases/tag/v6.1.0) | `v6.1.0` | *1 day ago* |
 
 ---
 
@@ -41,7 +41,7 @@
 | [**noderings/kitchen-noderings**](https://github.com/noderings/kitchen-noderings) | Test Kitchen driver for NodeRings: run your cookbook and infrastructure tests on NodeRings virtual machines | *2 weeks ago* |
 | [**perfectra1n/fjo**](https://github.com/perfectra1n/fjo) | A CLI for interacting with Forgejo that feels like `gh`, and implements all endpoints. | *2 months ago* |
 | [**eleboucher/memini**](https://github.com/eleboucher/memini) | Give any MCP-capable agent persistent memory: remember/recall over a tiered store with hybrid vector &#43; keyword retrieval. Single Go binary, SQLite or Postgres, embedded admin UI. | *3 months ago* |
-| [**MadBomber/asgard**](https://github.com/MadBomber/asgard) | A Ruby-based task runner for any project, any language.  Its built on the might Thor ruby library. Projects define tasks in a .loki file.  Task dependency is tracked and tasks can run concurrently. | *3 months ago* |
+| [**MadBomber/asgard**](https://github.com/MadBomber/asgard) | A Ruby-based task runner for any project, any language.  Its built on the might Thor ruby library. Projects define tasks in a .loki file.  Task dependency is tracked and tasks can run concurrently. | *4 months ago* |
 | [**jamiedavenport/capd**](https://github.com/jamiedavenport/capd) | Private, native macOS app to capture pages, text, notes, links, and images—and find them instantly with full-text search and OCR. Open source; no account or telemetry. | *4 months ago* |
 
 ---
