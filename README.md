@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [damacus/med-tracker](https://github.com/damacus/med-tracker/releases/tag/v0.6.22) | `v0.6.22` | *today* |
-| [sous-chefs/firewalld](https://github.com/sous-chefs/firewalld/releases/tag/v7.1.0) | `v7.1.0` | *2 days ago* |
-| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.29.0) | `v0.29.0` | *2 days ago* |
-| [cinc-project/cinc-cli](https://github.com/cinc-project/cinc-cli/releases/tag/v0.34.1) | `v0.34.1` | *2 days ago* |
-| [sous-chefs/network_interfaces](https://github.com/sous-chefs/network_interfaces/releases/tag/v3.0.1) | `v3.0.1` | *2 days ago* |
+| [damacus/med-tracker](https://github.com/damacus/med-tracker/releases/tag/v0.6.22) | `v0.6.22` | *1 day ago* |
+| [sous-chefs/firewalld](https://github.com/sous-chefs/firewalld/releases/tag/v7.1.0) | `v7.1.0` | *3 days ago* |
+| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.29.0) | `v0.29.0` | *3 days ago* |
+| [cinc-project/cinc-cli](https://github.com/cinc-project/cinc-cli/releases/tag/v0.34.1) | `v0.34.1` | *3 days ago* |
+| [sous-chefs/network_interfaces](https://github.com/sous-chefs/network_interfaces/releases/tag/v3.0.1) | `v3.0.1` | *3 days ago* |
 
 ---
 
