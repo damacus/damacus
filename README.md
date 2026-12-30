@@ -26,11 +26,11 @@
 
 | Project | Release | When |
 |:--------|:-------:|-----:|
-| [damacus/robovac](https://github.com/damacus/robovac/releases/tag/v2.7.0) | `v2.7.0` | *today* |
-| [damacus/med-tracker](https://github.com/damacus/med-tracker/releases/tag/v0.6.23) | `v0.6.23` | *1 day ago* |
-| [sous-chefs/firewalld](https://github.com/sous-chefs/firewalld/releases/tag/v7.1.0) | `v7.1.0` | *4 days ago* |
-| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.29.0) | `v0.29.0` | *4 days ago* |
-| [cinc-project/cinc-cli](https://github.com/cinc-project/cinc-cli/releases/tag/v0.34.1) | `v0.34.1` | *4 days ago* |
+| [damacus/med-tracker](https://github.com/damacus/med-tracker/releases/tag/v0.6.24) | `v0.6.24` | *1 day ago* |
+| [damacus/robovac](https://github.com/damacus/robovac/releases/tag/v2.7.0) | `v2.7.0` | *1 day ago* |
+| [sous-chefs/firewalld](https://github.com/sous-chefs/firewalld/releases/tag/v7.1.0) | `v7.1.0` | *5 days ago* |
+| [cinc-project/cinc-server-ng](https://github.com/cinc-project/cinc-server-ng/releases/tag/v0.29.0) | `v0.29.0` | *5 days ago* |
+| [cinc-project/cinc-cli](https://github.com/cinc-project/cinc-cli/releases/tag/v0.34.1) | `v0.34.1` | *5 days ago* |
 
 ---
 
